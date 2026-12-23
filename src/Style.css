@@ -1,0 +1,80 @@
+body 
+{
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+background-color: lightgray;    
+}
+
+.app
+{
+width: 40%;
+height: auto;
+margin: auto;
+background-color: white;
+padding: 35px;
+margin-top: 5%;
+border-radius: 25px;
+text-align: center;    
+animation: 2s alternate fadeInTopLeft;
+}
+.app hr 
+{
+width: 30%;
+border: solid 2px blue;    
+}
+.app h1 
+{
+color: blue;    
+font-size: 45px;
+font-family: cursive;
+animation: 2s infinite fadeIn;
+}
+.app input 
+{
+width: 80%;
+height: auto;
+margin: auto;
+padding: 8px;
+border: none;
+border-bottom: solid 2px blue;    
+}
+.app textarea
+{
+width: 80%;
+height: auto;
+margin: auto;
+padding: 8px;
+border: none;
+border-bottom: solid 2px blue;        
+}
+.app input[type="submit"]
+{
+
+width: 35%;
+height: auto;
+margin: auto;
+padding: 15px;
+border: none;
+background-color: blue;
+color: white;
+margin: 5px;
+}
+.app input[type="reset"]
+{
+width: 35%;
+height: auto;
+margin: auto;
+padding: 15px;
+border: none;
+background-color: red;
+color: white;
+margin: 5px;
+}
+
+.app h2 
+{
+font-size: 30px;
+font-family: cursive;
+color: blue;    
+} 
